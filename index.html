@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/128/6769/6769825.png" type="image/x-icon">
+</head>
+
+<body>
+    <h1>ROCK - PAPER - SCISSORS</h1>
+
+    <div class="choices">
+        <div id="rock">
+            <button onclick="playGame('Rock')">
+                <img src="Images/rock-hand.png" alt="rock">
+            </button>
+            <p>Rock</p>
+        </div>
+        <div id="paper">
+            <button onclick="playGame('Paper')">
+                <img src="Images/paper-hand.png" alt="paper">
+            </button>
+            <p>Paper</p>
+        </div>
+        <div id="scissors">
+            <button onclick="playGame('Scissors')">
+                <img src="Images/scissors-hand.png" alt="scissors">
+            </button>
+            <p>Scissors</p>
+        </div>
+    </div>
+
+    <div class="choice-display">
+        <div class="player">Player Choose: <span id="player-choice"></span> </div>
+        <div class="computer">Computer Choose: <span id="computer-choice"></span> </div>
+    </div>
+
+    <div id="result-display"></div>
+
+    <div class="score-display">
+        <div class="player">Player Score: <span id="player-score">0</span></div>
+        <div class="computer">Computer Score: <span id="computer-score">0</span></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

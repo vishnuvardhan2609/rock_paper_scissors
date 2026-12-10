@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+body {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+h1 {
+    width: 100%;
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    background-color: hsl(200, 60%, 10%);
+}
+
+.choices {
+    display: flex;
+    text-align: center;
+    margin: 25px 0px;
+}
+
+.choices button {
+    width: 140px;
+    height: 140px;
+    margin: 0px 30px;
+    border: none;
+    border-radius: 50%;
+    background-color: hsl(200, 100%, 70%);
+    transition: all 200ms ease;
+}
+
+.choices button:hover {
+    background-color: hsla(200, 100%, 80%, 0.70);
+    outline: 6px solid hsl(200, 60%, 10%);
+    cursor: pointer;
+}
+
+.choices button:active {
+    scale: 0.7;
+}
+
+.choices img {
+    height: 120px;
+    border-radius: 50%;
+}
+
+.choices #rock img {
+    height: 110px;
+}
+
+.choices img:hover {
+    transform: scale(1.2, 1.2);
+    transition: 200ms;
+}
+
+.choices p {
+    margin-top: 15px;
+    font-size: 20px;
+    color: hsl(0, 0%, 20%);
+}
+
+.player,
+.computer {
+    width: 100%;
+    font-size: 28px;
+    text-align: center;
+    color: hsl(0, 0%, 10%)
+}
+
+.choice-display {
+    margin-bottom: 20px;
+}
+
+#result-display {
+    font-size: 45px;
+    text-shadow: 2px 2px 2px black;
+}
+
+.score-display {
+    margin-top: 20px;
+}
+
+.greenText,
+#player-choice,
+#player-score {
+    color: hsl(130, 84%, 54%);
+}
+
+.redText,
+#computer-choice,
+#computer-score {
+    color: hsl(0, 84%, 60%);
+}
+
+.blueText {
+    color: hsl(200, 100%, 40%);
+}
+
+
+/* --------------------------------- Media Queries --------------------------------- */
+/* Media query for tablets are large screen mobile devices */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 40px;
+        margin-top: 80px;
+    }
+
+    .choices {
+        margin: 100px 0px 50px;
+    }
+
+    .choices button {
+        width: 120px;
+        height: 120px;
+    }
+
+    .choices img {
+        height: 100px;
+    }
+
+    .choices #rock img {
+        height: 90px;
+    }
+
+    .choices p {
+        font-size: 18px;
+    }
+
+    .player,
+    .computer {
+        font-size: 24px;
+    }
+
+    #result-display {
+        font-size: 35px;
+    }
+}
+
+/* Media query for mobile devices */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+        margin-top: 80px;
+    }
+
+    .choices {
+        margin: 80px 0px 40px;
+    }
+
+    .choices button {
+        width: 90px;
+        height: 90px;
+        margin: 0px 20px;
+    }
+
+    .choices img {
+        height: 70px;
+    }
+
+    .choices #rock img {
+        height: 60px;
+    }
+
+    .choices p {
+        font-size: 16px;
+    }
+
+    .player,
+    .computer {
+        font-size: 20px;
+    }
+
+    #result-display {
+        font-size: 25px;
+        text-align: center;
+        padding: 0px 40px;
+    }
+}
